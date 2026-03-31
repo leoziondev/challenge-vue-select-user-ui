@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+@layer base {
+  
+}
+
+.bg-background {
+    background: oklch(14.5% 0.042 264.695);
+}
